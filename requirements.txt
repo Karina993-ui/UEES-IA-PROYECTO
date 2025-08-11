@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+pydantic
+joblib
+matplotlib
+streamlit
+pyyaml
+# Opcionales (comente si no los usará)
+prophet
+tensorflow

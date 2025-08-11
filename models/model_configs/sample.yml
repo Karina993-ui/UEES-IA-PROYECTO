@@ -1,0 +1,6 @@
+rl:
+  episodes: 500
+  alpha: 0.1
+  gamma: 0.95
+  epsilon: 0.1
+  price_grid: [599, 699, 799, 899, 999, 1099]
